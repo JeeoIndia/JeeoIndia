@@ -131,6 +131,31 @@ I am open to:
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+---
+
+## 🚀 Featured Projects
+
+### 1. Damaru – EduLearn Platform
+[![Damaru](https://img.shields.io/badge/Visit-Damaru-orange?style=for-the-badge)](https://damaru.online)
+
+An educational technology platform providing digital learning resources and educational solutions.
+
+**Tech:** ASP.NET, C#, SQL Server, HTML, CSS, JavaScript.
+
+### 2. Tiffin Wala – Digital Tiffin Service
+[![Tiffin Wala](https://img.shields.io/badge/Project-Tiffin_Wala-orange?style=for-the-badge)](https://github.com/JeeoIndia/TiffinWala)
+
+A digital tiffin management platform for customers, orders, payments and daily business operations.
+
+**Tech:** ASP.NET Core, C#, SQL Server, PWA.
+
+### 3. Vikrant Developer Portfolio
+[![Portfolio](https://img.shields.io/badge/View-Portfolio-blue?style=for-the-badge)](https://jeeoindia.github.io/VikrantPortfolio/)
+
+My professional portfolio showcasing development skills, projects and services.
+
+**Tech:** HTML, CSS, JavaScript.
+
 ⭐ *Turning ideas into useful digital products.*
 
 **Vikrant Kumar | Full Stack Developer & AI Solutions Developer**
