@@ -156,6 +156,14 @@ My professional portfolio showcasing development skills, projects and services.
 
 **Tech:** HTML, CSS, JavaScript.
 
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JeeoIndia&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Activity Graph" />
+</p>
+
 ⭐ *Turning ideas into useful digital products.*
 
 **Vikrant Kumar | Full Stack Developer & AI Solutions Developer**
